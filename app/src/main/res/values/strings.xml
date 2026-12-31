@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Minha Agenda</string>
+    <string name="abrir_menu">Abrir menu</string>
+    <string name="fechar_menu">Fechar menu</string>
+
+    <string name="menu_calendario">Calendário</string>
+    <string name="menu_autocuidado">Autocuidado</string>
+    <string name="menu_academico">Acadêmico</string>
+    <string name="menu_entretenimento">Entretenimento</string>
+
+    <string name="titulo_calendario">Minha Agenda</string>
+    <string name="titulo_autocuidado">Autocuidado</string>
+    <string name="titulo_academicas">Acadêmicas</string>
+    <string name="titulo_entretenimento">Entretenimento</string>
+
+    <string name="em_construcao">Esta tela será construída nas próximas etapas.</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_calendario"
+            android:icon="@drawable/ic_calendario"
+            android:title="@string/menu_calendario" />
+        <item
+            android:id="@+id/nav_autocuidado"
+            android:icon="@drawable/ic_autocuidado"
+            android:title="@string/menu_autocuidado" />
+        <item
+            android:id="@+id/nav_academico"
+            android:icon="@drawable/ic_academico"
+            android:title="@string/menu_academico" />
+        <item
+            android:id="@+id/nav_entretenimento"
+            android:icon="@drawable/ic_entretenimento"
+            android:title="@string/menu_entretenimento" />
+    </group>
+</menu>

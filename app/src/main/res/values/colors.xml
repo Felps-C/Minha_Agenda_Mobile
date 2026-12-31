@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="roxo_principal">#6D28D9</color>
+    <color name="roxo_escuro">#4C1D95</color>
+    <color name="roxo_claro">#EDE9FE</color>
+    <color name="roxo_borda">#DDD6FE</color>
+    <color name="fundo">#F6F2FB</color>
+    <color name="texto">#2E1065</color>
+    <color name="texto_suave">#7C6A9E</color>
+    <color name="texto_apagado">#C4B5DB</color>
+    <color name="branco">#FFFFFF</color>
+
+    <!-- Cores dos tipos de anotação (iguais às do protótipo) -->
+    <color name="tipo_trabalho">#2563EB</color>
+    <color name="tipo_evento">#EC4899</color>
+    <color name="tipo_autocuidado">#22C55E</color>
+    <color name="tipo_academico">#F97316</color>
+    <color name="tipo_entretenimento">#06B6D4</color>
+    <color name="texto_menu">#3B2A5E</color>
+    <color name="texto_legenda">#6B5B8C</color>
+    <color name="selo_laranja_texto">#C2410C</color>
+</resources>

@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fundo"
+    android:orientation="vertical">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="@color/roxo_principal"
+        app:contentInsetStartWithNavigation="0dp"
+        app:titleMarginStart="4dp"
+        app:titleTextAppearance="@style/TituloBarra"
+        app:titleTextColor="@color/branco" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="12dp"
+            android:paddingTop="16dp"
+            android:paddingEnd="12dp"
+            android:paddingBottom="16dp">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="0dp" android:orientation="vertical">
+    <TextView style="@style/Rotulo" android:text="Nome do remédio" />
+    <EditText android:id="@+id/et_nome" style="@style/Entrada" android:importantForAutofill="no" android:inputType="textCapSentences" />
+</LinearLayout>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:orientation="horizontal">
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="0dp" android:orientation="vertical">
+        <TextView style="@style/Rotulo" android:text="Dose" />
+        <EditText android:id="@+id/et_dose" style="@style/Entrada" android:importantForAutofill="no" android:inputType="text" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="12dp" android:orientation="vertical">
+        <TextView style="@style/Rotulo" android:text="Quantidade" />
+        <EditText android:id="@+id/et_quantidade" style="@style/Entrada" android:importantForAutofill="no" android:inputType="text" />
+    </LinearLayout>
+</LinearLayout>
+<TextView style="@style/Rotulo" android:layout_marginTop="16dp" android:text="Horários" />
+<com.google.android.material.chip.ChipGroup android:id="@+id/chips_horarios" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="0dp" app:chipSpacingHorizontal="8dp" app:chipSpacingVertical="8dp"  />
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:orientation="horizontal">
+    <TextView style="@style/Rotulo" android:layout_width="0dp" android:layout_weight="1" android:text="Repetir" />
+    <TextView android:id="@+id/tv_resumo_dias" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/texto_suave" android:textSize="12sp" />
+</LinearLayout>
+<LinearLayout android:id="@+id/dias_semana" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:orientation="horizontal" />
+<TextView style="@style/Rotulo" android:layout_marginTop="16dp" android:text="Como tomar" />
+<com.google.android.material.chip.ChipGroup android:id="@+id/grupo_instrucao" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="0dp" app:chipSpacingHorizontal="8dp" app:chipSpacingVertical="8dp" app:singleSelection="true" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:background="@drawable/bg_cartao" android:orientation="vertical" android:paddingStart="16dp" android:paddingEnd="16dp" android:paddingTop="14dp" android:paddingBottom="14dp">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+    <ImageView android:layout_width="36dp" android:layout_height="36dp" android:background="@drawable/bg_circulo_claro" android:importantForAccessibility="no" android:padding="9dp" android:src="@drawable/ic_sino" />
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="12dp" android:layout_marginEnd="8dp" android:orientation="vertical">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/inter_medium" android:text="Insistir até eu confirmar" android:textColor="@color/texto" android:textSize="14sp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Avisa de novo se eu não tocar em “Já tomei”" android:textColor="@color/texto_suave" android:textSize="12sp" />
+    </LinearLayout>
+    <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/sw_insistir" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="Insistir até eu confirmar" android:checked="true" />
+</LinearLayout>
+<LinearLayout android:id="@+id/bloco_intervalo" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:gravity="center_vertical" android:orientation="horizontal">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="8dp" android:text="A cada" android:textColor="@color/texto_suave" android:textSize="13sp" />
+    <com.google.android.material.chip.ChipGroup android:id="@+id/grupo_intervalo" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="0dp" app:chipSpacingHorizontal="8dp" app:chipSpacingVertical="8dp" app:selectionRequired="true" app:singleSelection="true" />
+</LinearLayout>
+</LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:paddingBottom="12dp">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_salvar"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:fontFamily="@font/inter_semibold"
+            android:letterSpacing="0"
+            android:text="Salvar remédio"
+            android:textAllCaps="false"
+            android:textSize="15sp"
+            app:cornerRadius="16dp"
+            app:icon="@drawable/ic_salvar"
+            app:iconGravity="textStart" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_excluir"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:letterSpacing="0"
+            android:text="Excluir remédio"
+            android:textAllCaps="false"
+            android:textColor="#DC2626"
+            android:visibility="gone" />
+    </LinearLayout>
+</LinearLayout>
